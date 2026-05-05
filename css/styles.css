@@ -1,0 +1,387 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+  background-color: #004080;
+  color: white;
+  padding: 15px 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo-titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-titulo a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.logo {
+  font-size: 28px;
+}
+
+.logo-img {
+    width: 100px;
+    border-radius: 100%;
+    margin-right: 10px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+  padding: 15px;
+  text-transform: uppercase;
+}
+
+.active {
+  background-color: #CCE9F7;
+  color: black !important;
+  border-radius: 25px;
+}
+
+.menu-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav a:hover {
+    background-color: #CCE9F7;
+    color: black;
+    border-radius: 25px;
+}
+.acessibilidade button {
+  margin-left: 5px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* BOAS-VINDAS */
+.boas-vindas {
+  text-align: center;
+  background-image: url("../img/background.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.boas-vindas2 {
+  text-align: center;
+  background-image: url("../img/background-2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.boas-vindas3 {
+  text-align: center;
+  background-image: url("../img/background-3.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+
+.boas-vindas h2, .boas-vindas2 h2, .boas-vindas3 h2 {
+    color: #004080;
+    font-size: 42px;
+}
+
+.boas-vindas p, .boas-vindas2 p, .boas-vindas3 p {
+    font-size: 24px;
+}
+
+.boas-vindas-shadow {
+    background-color: rgba(255, 255, 255, 0.514);
+    height: inherit;
+    width: inherit;
+    display: block;
+    padding: 120px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.h2-cards {
+    text-align: center;
+    padding: 0 20px;
+}
+
+.card {
+  background: #3182d415;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  border-radius: 10px;
+  /* Sombra (box-shadow): deslocamento X, Y, desfoque e cor */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.404);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.cards iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 5%;
+}
+
+.card p {
+  line-height: 1.6;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  background: #004080;
+  color: white;
+  padding: 10px 17px; 
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+/* VÍDEO */
+.video {
+  padding: 30px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  background: #004080;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 25px;
+}
+
+.form-contato {
+  margin: 0 auto;
+  width: 50%;
+  background-color: #3182d415;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.404);
+  margin-bottom: 40px;
+}
+
+#nome {
+  width: 95%;
+  height: 15px;
+  border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+#mensagem {
+  width: 95%;
+  height: 70px;
+  border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+#btn {
+  padding: 10px 15px;
+  background-color: #004080;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  border-radius: 15px;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+#Fnome, #Fmsg {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 40px;
+  cursor: pointer;
+  transition: all 0.6s ease;
+  position: relative;
+  left: 0;
+}
+
+.nav.active {
+  display: flex;
+}
+
+.nav-mobile.active {
+  left: 0;
+}
+
+.nav-mobile a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.menu-toggle.active1 {
+  left: 45%;
+}
+
+
+.nav-mobile {
+    left: -45%;
+    transition: all 0.6s ease;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    border-radius: 0 15px 15px 0px;
+    height: 500px;
+    width: 35%;
+    background-color: white;
+    padding: 20px;
+}
+
+.nav-mobile a {
+  color: black;
+  text-decoration: none;
+  margin: 20px 0px;
+  padding: 15px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1444px) {
+  .logo-titulo a {
+    display: flex;
+    flex-direction: column;
+  }
+  .logo-img {
+    margin: 0;
+  }
+
+}
+
+@media (max-width: 1330px) {
+  .container {
+    flex-direction: column;
+  }
+  .menu-nav {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 1073px) {
+  .nav {
+    display: none;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  .menu-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  .boas-vindas-shadow {
+    padding: 120px 80px;
+  }
+}
+@media (max-width: 880px) {
+  .boas-vindas-shadow {
+    padding: 120px 60px;
+  }
+  .card { 
+    padding: 15px;
+  }
+}
+
+@media (max-width: 632px) {
+  .boas-vindas-shadow {
+    padding: 120px 40px;
+  }
+  .card {
+    padding: 15px;
+    width: 400px;
+  }
+  .form-contato {
+    width: 80%;
+  }
+}
+
+@media (max-width: 520px) {
+  .nav-mobile {
+    left: -65%;
+    width: 55%;
+  }
+  .menu-toggle.active1 {
+    left: 66%;
+  }
+}
+
+@media (max-width: 397px) {
+  .nav-mobile {
+    left: -67%;
+    width: 55%;
+  }
+  .menu-toggle.active1 {
+    left: 72%;
+  }
+  .menu-toggle.active1  {
+    color: black;
+  }
+}
+
+@media (max-width: 332px) {
+  .nav-mobile {
+    left: -70%;
+    width: 55%;
+  }
+  .menu-toggle.active1 {
+    left: 75%;
+  }
+}
+
+@media (max-width: 332px) {
+  .nav-mobile {
+    left: -72%;
+    width: 55%;
+  }
+  .menu-toggle.active1 {
+    left: 79%;
+  }
+}
+
+@media (max-width: 385px) {
+  .boas-vindas-shadow {
+    padding: 120px 10px;
+  }
+}
